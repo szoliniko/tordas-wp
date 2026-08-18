@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "wordpress-tordasi": {
+      "command": "npx",
+      "args": ["-y", "mcp-wordpress@3.3.32"],
+      "env": {
+        "WORDPRESS_SITE_URL": "${WORDPRESS_SITE_URL:-https://tordasielmenyfalu.hu}",
+        "WORDPRESS_USERNAME": "${WORDPRESS_USERNAME}",
+        "WORDPRESS_APP_PASSWORD": "${WORDPRESS_APP_PASSWORD}",
+        "WORDPRESS_AUTH_METHOD": "app-password",
+        "DISABLE_CACHE": "false",
+        "NODE_EXTRA_CA_CERTS": "${NODE_EXTRA_CA_CERTS:-}"
+      }
+    },
+    "gohighlevel-salesinnovo": {
+      "command": "npx",
+      "args": ["-y", "@drausal/gohighlevel-mcp"],
+      "env": {
+        "GHL_API_TOKEN": "${GHL_API_TOKEN}",
+        "GHL_LOCATION_ID": "${GHL_LOCATION_ID}"
+      }
+    }
+  }
+}

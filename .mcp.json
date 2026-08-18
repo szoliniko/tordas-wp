@@ -8,8 +8,7 @@
         "WORDPRESS_USERNAME": "${WORDPRESS_USERNAME}",
         "WORDPRESS_APP_PASSWORD": "${WORDPRESS_APP_PASSWORD}",
         "WORDPRESS_AUTH_METHOD": "app-password",
-        "DISABLE_CACHE": "false",
-        "NODE_EXTRA_CA_CERTS": "${NODE_EXTRA_CA_CERTS:-}"
+        "NODE_USE_ENV_PROXY": "1"
       }
     },
     "gohighlevel-salesinnovo": {
@@ -17,7 +16,8 @@
       "args": ["-y", "@drausal/gohighlevel-mcp"],
       "env": {
         "GHL_API_TOKEN": "${GHL_API_TOKEN}",
-        "GHL_LOCATION_ID": "${GHL_LOCATION_ID}"
+        "GHL_LOCATION_ID": "${GHL_LOCATION_ID}",
+        "NODE_USE_ENV_PROXY": "1"
       }
     }
   }
